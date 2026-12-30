@@ -3,7 +3,7 @@
   "configVersion": 1,
   "workspaces": {
     "": {
-      "name": "@example-apps/expo-sketchbook",
+      "name": "sketchbook",
       "dependencies": {
         "@react-native-async-storage/async-storage": "2.2.1",
         "expo": "~57.0.20",

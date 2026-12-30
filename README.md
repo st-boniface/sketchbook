@@ -2,6 +2,8 @@
 
 A local-first vector sketchbook for quick drawing studies.
 
+![Sketchbook in the browser](docs/preview.jpg)
+
 ## MVP contract
 
 - Create multiple named sketches.
@@ -17,8 +19,10 @@ A local-first vector sketchbook for quick drawing studies.
 
 This MVP owns vector sketch state only. Reference images, layers, pressure sensitivity, image/vector export, artwork cataloging, and drawing-study aids should be added only after real use reveals which of them matter.
 
-## Local checks
+## Development
 
 ```sh
-bun run verify
+bun install
+bun run start   # Expo development server
+bun run verify  # tests, type check and web build
 ```

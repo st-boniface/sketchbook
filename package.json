@@ -1,5 +1,5 @@
 {
-  "name": "@example-apps/expo-sketchbook",
+  "name": "sketchbook",
   "version": "0.1.0",
   "private": true,
   "main": "expo-router/entry",
@@ -9,6 +9,7 @@
     "ios": "expo start --ios",
     "web": "expo start --web",
     "build": "expo export --platform web",
+    "build:pages": "EXPO_PUBLIC_GITHUB_PAGES_BASE_URL=/sketchbook bun run build && cp dist/index.html dist/404.html",
     "typecheck": "tsc --noEmit",
     "test": "bun test",
     "verify": "bun run test && bun run typecheck && bun run build"
